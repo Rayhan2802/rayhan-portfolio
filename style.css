@@ -253,17 +253,13 @@ body.light-mode .header {
   text-align: center;
 }
 
-.profile-image {
+.profile-photo {
   width: 120px;
   height: 120px;
   border-radius: 50%;
-  display: grid;
-  place-items: center;
+  object-fit: cover;
+  display: block;
   margin: 0 auto 20px;
-  font-size: 2rem;
-  font-weight: 800;
-  background: linear-gradient(135deg, var(--accent), var(--accent-2));
-  color: white;
 }
 
 .profile-card h3 {
